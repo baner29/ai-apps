@@ -222,3 +222,8 @@ __marimo__/
 # JavaScript dependencies and build output
 node_modules/
 dist/
+
+# Added 2026-11-29: build output, local databases and OS junk never belong in this repo
+.next/
+*.db
+.DS_Store
